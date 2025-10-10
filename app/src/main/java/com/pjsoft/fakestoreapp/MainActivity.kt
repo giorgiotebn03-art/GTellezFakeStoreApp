@@ -15,6 +15,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
+import com.pjsoft.fakestoreapp.designPatterns.RetrofitInstance
 import com.pjsoft.fakestoreapp.sceens.HomeScreen
 import com.pjsoft.fakestoreapp.sceens.ProductDetailScreen
 import com.pjsoft.fakestoreapp.ui.theme.FakeStoreAppTheme
@@ -43,7 +44,7 @@ class MainActivity : ComponentActivity() {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     NavHost(
                         navController = navController,
-                        startDestination = HomeScreenRoute
+                        startDestination = RetrofitInstance
                     ) {
                         composable<HomeScreenRoute> {
                             HomeScreen(navController)
